@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09122a">
+<meta name="referrer" content="no-referrer">
+<title>Privacy policy · Voltora</title>
+<script>
+(function() {
+  const langs = ['de','en','es','fr','nb','pl','fi','tr'];
+  for (const tag of (navigator.languages || [navigator.language])) {
+    let code = tag.toLowerCase().split('-')[0];
+    if (code === 'no' || code === 'nn') code = 'nb';
+    if (!langs.includes(code)) continue;
+    if (code !== 'en') location.replace('privacy-' + code + '.html' + location.hash);
+    break;
+  }
+})();
+</script>
+<link rel="alternate" hreflang="de" href="privacy-de.html">
+<link rel="alternate" hreflang="en" href="privacy-en.html">
+<link rel="alternate" hreflang="es" href="privacy-es.html">
+<link rel="alternate" hreflang="fr" href="privacy-fr.html">
+<link rel="alternate" hreflang="nb" href="privacy-nb.html">
+<link rel="alternate" hreflang="pl" href="privacy-pl.html">
+<link rel="alternate" hreflang="fi" href="privacy-fi.html">
+<link rel="alternate" hreflang="tr" href="privacy-tr.html">
+<link rel="icon" href="voltora.png">
+<link rel="stylesheet" href="voltora.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img width="44" height="44" src="voltora.png" alt="">VOLTORA</div>
+  <details>
+    <summary><svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.6" ry="8.5"/><path d="M1.5 10h17"/></svg>English</summary>
+    <nav aria-label="Language"><a hreflang="de" lang="de" href="privacy-de.html">Deutsch</a><a hreflang="en" lang="en" href="privacy-en.html" aria-current="page">English</a><a hreflang="es" lang="es" href="privacy-es.html">Español</a><a hreflang="fr" lang="fr" href="privacy-fr.html">Français</a><a hreflang="nb" lang="nb" href="privacy-nb.html">Norsk bokmål</a><a hreflang="pl" lang="pl" href="privacy-pl.html">Polski</a><a hreflang="fi" lang="fi" href="privacy-fi.html">Suomi</a><a hreflang="tr" lang="tr" href="privacy-tr.html">Türkçe</a></nav>
+  </details>
+</header>
+<main>
+  <div class="hero">
+    <div class="pitch" aria-hidden="true"></div>
+    <small>VOLTORA &nbsp; / &nbsp; iOS</small>
+    <h1>Privacy policy</h1>
+    <div class="meta">22 December 2026 &nbsp; · &nbsp; v1.1</div>
+  </div>
+  <nav class="tabs"><a href="summary-en.html">Summary</a><a href="terms-en.html">User agreement</a><a href="privacy-en.html" aria-current="page">Privacy policy</a><a href="support-en.html">Support</a></nav>
+  <article><section><span class="num" aria-hidden="true">01</span><div><h2>Voltora and your privacy</h2><p>Contact Voltora’s developer named on the App Store at <a href="mailto:hagankrer1@gmail.com">hagankrer1@gmail.com</a>. No separate account is needed for career mode.</p></div></section>
+<section><span class="num" aria-hidden="true">02</span><div><h2>On your device</h2><p>Your device stores your career, squad, results, gold balance and transaction records. It also keeps language, audio and notification preferences and the version, date and language of the agreement you accepted.</p></div></section>
+<section><span class="num" aria-hidden="true">03</span><div><h2>App Store payments</h2><p>Apple processes payments. We use verified transaction IDs, products, quantities and refund status to deliver gold once and process refunds. We do not receive your card number or Apple Account password.</p></div></section>
+<section><span class="num" aria-hidden="true">04</span><div><h2>Game Center</h2><p>Apple handles sign-in and invitations for friendlies. The game uses a Game Center ID to recognize your opponent. During play the devices exchange clubs, game versions, a temporary match code, controls and synchronization data. Opponents do not receive career files. Manage Game Center in device settings.</p></div></section>
+<section><span class="num" aria-hidden="true">05</span><div><h2>Notifications</h2><p>Match, mission and transfer reminders are scheduled locally. Checking for updates or enabling update alerts sends the app identifier and storefront country to Apple. Servers can see your IP address when you connect. Disable notifications in the game or in device settings.</p></div></section>
+<section><span class="num" aria-hidden="true">06</span><div><h2>Remote release alerts</h2><p>In supported builds, enabling alerts sends a random installation ID, push token, storefront country, language, app and OS versions and last announced version to Voltora’s server over HTTPS. This lets Apple deliver one alert per compatible update. The server deletes the registration when it receives a cancellation or invalid token response. Offline cancellations are retried when you reopen the game online.</p></div></section>
+<section><span class="num" aria-hidden="true">07</span><div><h2>Retention and deletion</h2><p>Local data stays in the app’s private storage until you delete the app and its data. Doing so may erase your career and remaining gold. Turn off update alerts first. Manage backups and Apple’s store records through the respective services. Voltora does not sell personal data or track you for advertising.</p></div></section>
+<section><span class="num" aria-hidden="true">08</span><div><h2>Contact and rights</h2><p>We keep your email address and message as long as needed to respond and meet legal obligations. Send access, correction or deletion requests to <a href="mailto:hagankrer1@gmail.com">hagankrer1@gmail.com</a>. Do not send passwords or card details.</p></div></section></article>
+  <aside><a href="https://www.apple.com/legal/privacy/en-ww/" rel="noreferrer">Apple privacy policy <span aria-hidden="true">↗</span></a></aside>
+</main>
+<footer>
+  <div><strong>Voltora</strong> &nbsp; · &nbsp; <a href="mailto:hagankrer1@gmail.com">hagankrer1@gmail.com</a></div>
+  <p>GitHub Pages logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub privacy statement <span aria-hidden="true">↗</span></a></p>
+</footer>
+<script>
+const picker = document.querySelector('details');
+document.addEventListener('click', e => { if (!picker.contains(e.target)) picker.open = false; });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && picker.open) { picker.open = false; picker.querySelector('summary').focus(); }
+});
+</script>
+</body></html>
